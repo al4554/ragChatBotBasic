@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+!.env.example
+
+# Generated vector embeddings & local caches
+data/processed/*.json
+.cache/
+models/
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
